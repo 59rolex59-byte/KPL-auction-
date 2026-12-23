@@ -1,0 +1,5 @@
+# KPL Royal Auction
+
+Node.js 18+ and npm required. Run `npm install` then `npm start`. Open http://localhost:3000. For a public URL, deploy this folder to a Node.js hosting service (e.g. Render web service): build command `npm install`, start command `npm start`. Use one instance; the app uses in-memory rooms and Socket.IO. Hosting charges may apply. Share the resulting HTTPS URL with owners. Do not use a static-only host.
+
+Create an admin room, copy the room code and each owner's private key, and send each owner only their own key. Owners join on their phones. Admin adds players, starts each lot, and can mark sold/unsold or advance. Bids are validated on the server. Countdown resets to 30 seconds on each bid and automatically sells to the leader or marks unsold. Each team starts with 100,000 virtual points, max 11 players, increment 500. Admin keys are retained in the browser session; keep the keys private. No real money. Rooms and results are lost on server restart; this is a small-event prototype, not a persistent production service. Server clock should be accurate. Team names and rules can be edited in server.js before deployment.
